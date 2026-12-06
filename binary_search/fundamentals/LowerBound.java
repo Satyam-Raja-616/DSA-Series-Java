@@ -23,10 +23,10 @@ public class LowerBound {
       if (arr[m] >= tar) {
         a = m;
 
-        e = m-1;
+        e = m - 1;
       }
 
-      else{
+      else {
         s = m + 1;
       }
     }

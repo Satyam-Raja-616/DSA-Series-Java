@@ -1,4 +1,4 @@
-package Arrays.fundamentals;
+package arrays.fundamentals;
 
 public class SecondLargestElement {
   public static void main(String[] args) {

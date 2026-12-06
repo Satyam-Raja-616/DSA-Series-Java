@@ -9,7 +9,7 @@ public class Divisors {
     System.out.print("Enter no: ");
 
     int n = in.nextInt();
-    
+
     System.out.print("divisors of " + n + " : ");
 
     int i = 1;

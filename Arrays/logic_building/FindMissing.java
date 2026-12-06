@@ -1,4 +1,4 @@
-package Arrays.logic_building;
+package arrays.logic_building;
 
 public class FindMissing {
   public static void main(String[] args) {

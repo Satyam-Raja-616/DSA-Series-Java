@@ -1,4 +1,4 @@
-package Arrays.faq_hard;
+package arrays.faq_hard;
 
 import java.util.ArrayList;
 import java.util.List;

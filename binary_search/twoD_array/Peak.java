@@ -39,17 +39,17 @@ public class Peak {
 
       if (mat[maxR][m] > l && mat[maxR][m] > r) {
         return new int[] { maxR, m };
-      } 
-      
+      }
+
       else if (l > mat[maxR][m]) {
         e = m - 1;
-      } 
-      
+      }
+
       else {
         s = m + 1;
       }
     }
-    
-      return new int[] { -1, -1 };
+
+    return new int[] { -1, -1 };
   }
 }

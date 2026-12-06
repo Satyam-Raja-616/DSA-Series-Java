@@ -16,16 +16,16 @@ public class Armstrong {
     while (n > 0) {
       n = n / 10;
 
-      c = c+1;
+      c = c + 1;
     }
 
     int t = 0;
     while (x > 0) {
-      int r = x%10;
-      
+      int r = x % 10;
+
       t = t + (int) Math.pow(r, c);
 
-      x = x/10;
+      x = x / 10;
     }
 
     if (y == t) {
@@ -37,5 +37,5 @@ public class Armstrong {
     }
 
     in.close();
-}
+  }
 }

@@ -16,7 +16,7 @@ public class StrToInt {
         }
         continue;
       }
-      
+
       else if (!Character.isDigit(c)) {
         break;
       }

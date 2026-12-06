@@ -1,10 +1,10 @@
-package Arrays.fundamentals;
+package arrays.fundamentals;
 
 public class LargestElement {
   public static void main(String[] args) {
-   int[] nums = {3, 3, 6, 1};
+    int[] nums = { 3, 3, 6, 1 };
 
-   System.out.println("largest elem of arr: " + maxValue(nums));
+    System.out.println("largest elem of arr: " + maxValue(nums));
   }
 
   static int maxValue(int[] arr) {

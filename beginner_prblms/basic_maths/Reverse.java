@@ -12,9 +12,9 @@ public class Reverse {
 
     int t = 0;
     while (n > 0) {
-      int r = n%10;
+      int r = n % 10;
 
-      t = t*10 + r;
+      t = t * 10 + r;
 
       n = n / 10;
     }

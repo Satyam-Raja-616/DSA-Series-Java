@@ -1,4 +1,5 @@
 package binary_search.logic_building;
+
 import java.util.Arrays;
 
 public class FloorNdCeil {

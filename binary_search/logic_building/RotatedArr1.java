@@ -35,13 +35,13 @@ public class RotatedArr1 {
       }
 
       else {
-          if (arr[m] < tar && tar <= arr[e]) {
-            s = s + 1;
-          } else {
-            e = e -1;
-          }
+        if (arr[m] < tar && tar <= arr[e]) {
+          s = s + 1;
+        } else {
+          e = e - 1;
         }
       }
+    }
     return -1;
   }
 }
