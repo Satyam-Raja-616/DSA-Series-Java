@@ -1,4 +1,4 @@
-package strings;
+package strings_basic_nd_medium.parantheses;
 
 public class OutermostParanthesis {
   public static void main(String[] args) {

@@ -1,4 +1,4 @@
-package strings;
+package strings_basic_nd_medium.string_conversion;
 
 public class RomanToInt {
   public static void main(String[] args) {

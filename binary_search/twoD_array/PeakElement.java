@@ -2,7 +2,7 @@ package binary_search.twoD_array;
 
 import java.util.Arrays;
 
-public class Peak {
+public class PeakElement {
   public static void main(String[] args) {
     int mat[][] = {
         { 10, 20, 15 },

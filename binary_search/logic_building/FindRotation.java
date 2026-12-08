@@ -1,6 +1,6 @@
 package binary_search.logic_building;
 
-public class FindRotn {
+public class FindRotation {
   public static void main(String[] args) {
     int[] arr = { 4, 5, 6, 7, 0, 1, 2, 3 };
     System.out.println(rotn(arr));
